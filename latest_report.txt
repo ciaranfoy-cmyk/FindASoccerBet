@@ -1,0 +1,99 @@
+Window: last 6h vs previous 72h   (history in DB: 504.0h)
+Left out of the rankings (always discussed): bitcoin, ethereum
+Sources: R=Reddit T=Telegram 4=4chan N=News X=X/Twitter Y=YouTube   voic = distinct people-hours talking about it
+
+== MOST TALKED ABOUT ==
+coin                               voic posts  vs base  sentiment  src   top channels                            
+XMR · Monero                         12    15    2.5x  ~  -0.07  T4    /biz/, t.me/CoinBureau                   
+LINK · Chainlink                     10    10    2.3x  +  +0.12  4     /biz/                                    
+SOL · Solana                          4     5    0.8x  +  +0.20  T4    t.me/wublockchainenglish, t.me/coincodec CG#7
+LTC · Litecoin                        4     5    4.8x  ~  -0.06  T4    /biz/, t.me/binancekillers               
+XRP                                   4     4    0.6x  -  -0.33  4     /biz/                                    CG#12↑new GOOGLE-TRENDING
+ALGO · Algorand                       3     3    1.4x  ~  +0.00  4     /biz/                                    CG#3
+$SQQQ (unlisted)                      2     6   12.0x  ++ +0.77  T     t.me/degenpump_crypto_pump_signals       [pump/signal only]
+ZEC · Zcash                           2     2    1.4x  +  +0.23  TY    t.me/wublockchainenglish, yt:@c-zargetsc CG#8
+ARKM · Arkham                         2     2   12.0x  ~  -0.03  T     t.me/wublockchainenglish, t.me/CoinBurea 
+BTW · Bitway                          2     2    4.0x  -- -0.41  TY    t.me/binancekillers, yt:@thomaskralow    
+DOGE · Dogecoin                       2     2    1.3x  -- -0.54  4     /biz/                                    
+QRL · Quantum Resistant Ledger        2     2    6.0x  -- -0.40  4     /biz/                                    CG#13
+ARB · Arbitrum                        1     3    1.5x  ++ +0.77  T     t.me/degenpump_crypto_pump_signals       [pump/signal only]
+GRT · The Graph                       1     2    new   ~  -0.06  4     /biz/                                    
+WLFI · World Liberty Financial        1     1    0.9x  ++ +0.56  4     /biz/                                    
+GT · Gate                             1     1    4.0x  -- -0.38  4     /biz/                                    
+HASH · Provenance Blockchain          1     1    new   -- -0.82  T     t.me/binancekillers                      [pump/signal only]
+MON · Monad                           1     1    4.0x  ~  +0.00  4     /biz/                                    
+TRX · TRON                            1     1    2.0x  -- -0.36  T     t.me/WhaleBotAlerts                      
+SPK · Spark                           1     1    new   -- -0.36  T     t.me/WhaleBotAlerts                      
+BNB                                   1     1    0.9x  -- -0.98  4     /biz/                                    
+STX · Stacks                          1     1    2.0x  -- -0.57  T     t.me/CoinBureau                          
+TIA · Celestia                        1     1    new   -- -0.57  T     t.me/CoinBureau                          
+INJ · Injective                       1     1    1.2x  -- -0.57  T     t.me/CoinBureau                          
+KCS · KuCoin                          1     1    new   -- -0.57  T     t.me/CoinBureau                          
+
+== HEATING UP (buzz rising fastest vs its own baseline) ==
+coin                               voic posts  vs base  sentiment  src   top channels                            
+XMR · Monero                         12    15    2.5x  ~  -0.07  T4    /biz/, t.me/CoinBureau                   
+LTC · Litecoin                        4     5    4.8x  ~  -0.06  T4    /biz/, t.me/binancekillers               
+LINK · Chainlink                     10    10    2.3x  +  +0.12  4     /biz/                                    
+
+== NEW ON THE RADAR (first mentions ever, in this window) ==
+  (nothing yet)
+
+== ONLY IN SIGNAL/PUMP CHANNELS (not ranked above) ==
+  $SQQQ (unlisted) (6), ARB (3), HASH (1), ADA (1), HBAR (1), ZAMA (1), NEAR (1), $KAI (unlisted) (1)
+
+== EARLY SEARCH SIGNALS (climbing CoinGecko searches, price not run yet) ==
+NEAR · NEAR Protocol         #9 (from #14)  price 24h -20%  chatter: 1 voices
+
+== SEARCH INTEREST (CoinGecko trending now + Google & X Trends, 24h) ==
+ALGO · Algorand              CoinGecko #3  on list  27.0h (was #9 2h ago)  3 voices, 1.4x usual  price 24h +19%, 1h +10.9%, since listed +11%  (searched after a pump)
+HYPE · Hyperliquid           CoinGecko #4  on list  25.0h (was #6 2h ago)  0 voices (no chatter)  price 24h -10%, 1h -0.6%, since listed -10%
+QTC · Quantus                CoinGecko #5  on list   8.0h (was #8 2h ago)  0 voices (no chatter)  price 24h +44%, 1h -0.3%, since listed +14%  (searched after a pump)
+STRK · Starknet              CoinGecko #6  on list  12.0h (was #5 2h ago)  0 voices (no chatter)  price 24h +42%, 1h +9.9%, since listed +32%  (searched after a pump)
+SOL · Solana                 CoinGecko #7  on list  23.0h (was #2 2h ago)  4 voices, 0.8x usual  price 24h -16%, 1h +0.1%, since listed -15%
+ZEC · Zcash                  CoinGecko #8  on list   48h+ (was #4 2h ago)  2 voices, 1.4x usual  price 24h -14%, 1h -1.3%
+NEAR · NEAR Protocol         CoinGecko #9  on list  34.0h (was #14 2h ago)  1 voices, 3.0x usual  price 24h -20%, 1h -1.1%, since listed -21%  <- EARLY? climbing, price not run yet
+CKB · Nervos Network         CoinGecko #10 on list   0.0h (new in 2h)  0 voices (no chatter)  price 24h +44%, 1h +5.6%, since listed +0%  (searched after a pump)
+HBAR · Hedera                CoinGecko #11 on list   0.0h (new in 2h)  1 voices, 2.4x usual  price 24h -7%, 1h +0.2%, since listed +0%
+XRP                          CoinGecko #12 on list   0.0h (was #13 2h ago)  4 voices, 0.6x usual  price 24h -12%, 1h -0.6%, since listed +0%  GOOGLE: "xrp" 100+; GOOGLE: "xrp price" 1000+
+QRL · Quantum Resistant Ledg CoinGecko #13 on list   7.0h (was #11 2h ago)  2 voices, 6.0x usual  price 24h +7%, 1h +1.6%, since listed +2%
+LIT · Lighter                CoinGecko #14 on list   0.0h (new in 2h)  0 voices (no chatter)  price 24h -18%, 1h -1.6%, since listed +0%
+ONDO                         CoinGecko #15 on list   0.0h (new in 2h)  0 voices (no chatter)  price 24h -16%, 1h -0.3%, since listed +0%
+TRUMP · Official Trump                                     0 voices (no chatter)  GOOGLE: "trump iran war" 1000+
+
+== YOUTUBE (new videos from followed channels, 24h) ==
+@c-zargetscrypto1677   0.4h ago        35 views (85/h, 0.1x channel's typical video), 0 comments  ZEC Zcash Price Prediction: 5th of December
+@alexanderelorenzo     0.7h ago        64 views (94/h, 0.0x channel's typical video), 12 comments  Bitcoin vs. Stocks — Who Won Across 4 Cycles?
+@meetkevin             1.7h ago     1,409 views (868/h, 0.0x channel's typical video), 3 comments  Are they Right about Jensen? Faaaa
+@digitalassetnews      1.8h ago       258 views (146/h, 0.0x channel's typical video), 11 comments  Trump's Bitcoin loan just hit its liquidation range
+@coinbureau            1.9h ago     1,474 views (784/h, 0.0x channel's typical video), 8 comments  Is AI Going To DESTROY The Internet?
+@benjaminjcowen        2.8h ago    23,773 views (8,688/h, 0.2x channel's typical video), 177 comments  The Altcoin Reckoning Grand Finale
+@meetkevin             8.5h ago     9,271 views (1,095/h, 0.1x channel's typical video), 23 comments  The liquidation in crypto $BTC
+@coinbureau           10.5h ago   148,142 views (14,134/h, 3.4x channel's typical video), 798 comments  Bitcoin Keeps CRASHING!  <- TAKING OFF
+@mmcryptotube         11.7h ago    72,012 views (6,153/h, 0.9x channel's typical video), 534 comments  BITCOIN URGENT UPDATE!
+@cryptocapitalventure 12.1h ago    14,878 views (1,235/h, 0.8x channel's typical video), 138 comments  Crypto Is In FULL Panic Mode... The ONE Thing Holders Need To See Right Now
+@tylerhillcryptoyt    14.2h ago    13,134 views (924/h, 1.7x channel's typical video), 154 comments  CRYPTO EMERGENCY - MASSIVE LIQUIDATIONS JUST CRASHED THE MARKET  <- TAKING OFF
+@alexanderelorenzo    15.1h ago     3,311 views (220/h, 0.2x channel's typical video), 17 comments  What Bitcoin Cash Teaches About Betting Against Bitcoin
+@benjaminjcowen       16.7h ago   362,300 views (21,779/h, 2.7x channel's typical video), 786 comments  Bitcoin: Guess Who Just Woke Up  <- TAKING OFF
+@benjaminjcowen       16.9h ago    31,188 views (1,849/h, 0.2x channel's typical video), 40 comments  "If Bitcoin Does This, Then It's An Un-investable Asset?"
+@hackyourcrypto       17.2h ago       551 views (32/h, 4.8x channel's typical video), 0 comments  XRP Price: Could Real Demand Drive Its Next Move?  <- TAKING OFF
+@meetkevin            17.6h ago   128,785 views (7,327/h, 1.5x channel's typical video), 222 comments  Firing the CEO of Nvidia Again | 10Q Scandal  <- TAKING OFF
+@digitalassetnews     17.7h ago    38,120 views (2,153/h, 3.3x channel's typical video), 219 comments  Bitcoin Crashes Below $50K. Is Trump Next to SELL?  <- TAKING OFF
+@tomcrown             18.1h ago    22,935 views (1,266/h, 5.0x channel's typical video), 14 comments  CRYPTO CRASHING |  Live Bitcoin Trading  <- TAKING OFF
+@benjaminjcowen       18.4h ago   233,954 views (12,726/h, 1.8x channel's typical video), 330 comments  Bitcoin Capitulation LIVE SHOW!  <- TAKING OFF
+@cryptocapitalventure 18.4h ago    27,987 views (1,521/h, 1.5x channel's typical video), 175 comments  Worst Bitcoin Crash EVER (Welcome To Crypto Capitulation)  <- TAKING OFF
+@alexanderelorenzo    18.7h ago     2,312 views (124/h, 0.2x channel's typical video), 18 comments  Are We Overdue for a Bitcoin Bottom?
+@meetkevin            18.8h ago    69,556 views (3,715/h, 0.7x channel's typical video), 43 comments  wtf is happening
+@elliotrades_official 19.2h ago    22,687 views (1,185/h, 0.9x channel's typical video), 61 comments  How Bad Can This Bitcoin Crash Get? (Ft. Strive CEO)
+@elliotrades_official 19.2h ago         0 views (0/h), 0 comments  LIVE: How Bad Can This Bitcoin Crash Get? (Ft. Strive CEO)
+@thomaskralow         19.5h ago   119,620 views (6,150/h, 15.2x channel's typical video), 459 comments  🚨 BITCOIN WILL GET ME DIVORCED!!!! 🚨  <- TAKING OFF
+@michaelvdpoppe       19.9h ago     4,885 views (246/h, 2.2x channel's typical video), 22 comments  Bitcoin Under $50k: What Happens Next?  <- TAKING OFF
+@paulbarronnetwork    20.7h ago    49,372 views (2,392/h, 0.9x channel's typical video), 99 comments  Crypto Quantum Panic!🔥Altcoin Hunger Games! @TheRollupCo
+@cryptojebb           20.9h ago    17,714 views (848/h, 4.0x channel's typical video), 84 comments  BEFORE YOU LEAVE BITCOIN WATCH THIS VIDEO FIRST!  <- TAKING OFF
+@paulbarronnetwork    20.9h ago    61,869 views (2,962/h, 1.1x channel's typical video), 70 comments  Fed Rate Shock Clock ⏰ Crypto Market Update  <- TAKING OFF
+@hackyourcrypto       21.1h ago        44 views (2/h, 0.4x channel's typical video), 0 comments  Bitcoin’s 8-Week Losing Streak: Extreme Fear and ETF Outflows
+@coinbureau           22.9h ago     6,564 views (287/h, 0.2x channel's typical video), 13 comments  Why is Bitcoin falling after Nvidia's China chip controversy?
+@cryptocapitalventure 23.9h ago    13,663 views (573/h, 0.7x channel's typical video), 100 comments  I Haven't Seen Crypto This Bad In 9 Years... But Altcoins Are Doing Something IN
+@digitalassetnews     23.9h ago     1,426 views (60/h, 0.1x channel's typical video), 1 comments  Bitcoin dumped on quantum fear. Here's what the government said
+@cryptojebb           24.0h ago     6,367 views (266/h, 1.4x channel's typical video), 14 comments  Bitcoin In Free Fall To Bear Market Bottom - Where's The Bottom?  <- TAKING OFF
+
