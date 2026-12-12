@@ -1,0 +1,41 @@
+Market: BTC $48,043 +4.9% · ETH $1,472 +3.8% · mood nervous (-0.01) · your accounts: 1 bullish / 1 bearish posts (12h)
+
+🗣 MOST TALKED ABOUT (last 24h, BTC/ETH aside)
+LINK · Chainlink: 18 people, 1.5x usual (4chan, Telegram, YouTube; mixed) · $7.22, +4% 24h, +1% 7d
+SOL · Solana: 16 people, 1.0x usual (4chan, Telegram, YouTube; mixed) · $58.13, +3% 24h, +5% 7d
+XRP: 12 people, 0.6x usual (4chan, YouTube; positive) · $0.7855, +3% 24h, +9% 7d
+XMR · Monero: 9 people, 0.4x usual (4chan; negative) · $334, +2% 24h, +37% 7d
+LTC · Litecoin: 5 people, 1.5x usual (4chan, Telegram, YouTube; very positive) · $39.85, +8% 24h, +24% 7d
+BNB: 5 people, 1.4x usual (4chan, YouTube; positive) · $452, +4% 24h, +8% 7d
+QNT · Quant: 4 people, 1.0x usual (4chan, YouTube; mixed) · $113, +0% 24h, +2% 7d
+ICP · Internet Computer: 4 people, 1.9x usual (4chan; negative) · $1.51, +1% 24h, +3% 7d
+
+📈 GAINING ATTENTION THIS WEEK (share of all coin talk, vs the week before)
+XMR · Monero: 12.2% → 14.0% · $334, +2% 24h, +37% 7d
+STRK · Starknet: 0.4% → 1.8% · $0.03803, -9% 24h, -16% 7d
+GENIUS: 0.0% → 1.2% · $0.264, -3% 24h
+KAS · Kaspa: 0.1% → 1.2% · $0.02335, -3% 24h
+ARKM · Arkham: 0.2% → 1.1%
+PEPE: 1.9% → 2.7% · $3.62e-06, +5% 24h, +27% 7d
+📉 Fading: WLFI 4.1% → 0.8%, LINK 10.0% → 7.5%, HYPE 2.5% → 1.4%, STX 1.1% → 0.0%
+
+🎙 YOUR ACCOUNTS & YOUTUBERS
+XRP: @hackyourcrypto, @paulbarronnetwork
+LINK: @digitalassetnews, @paulbarronnetwork
+SOL: @paulbarronnetwork
+QNT: @hackyourcrypto
+UNI: @paulbarronnetwork
+▶ @paulbarronnetwork: "Ledger Wallets Bitcoin Being Drained!🚨NOT A DRILL!" (181,713 views, 2.5x their usual)
+▶ @meetkevin: "liquidated." (182,290 views, 2.2x their usual)
+▶ @hackyourcrypto: "XRP Price Update: From $3.84 to Just Over $1" (216 views, 1.7x their usual)
+
+🔎 MOST SEARCHED (CoinGecko): PONS +17%, PI +7%, HYPE +4%, PEPE +5%, BTW +12%, SOL +3%, LTC +8%, FET +0%
+
+📰 IN THE NEWS
+LINK: LATEST: 🚀 Chainlink co-founder Sergey Nazarov says the quantum scare is "a very positive situation which will actually propel cryp
+SOL: SkyBridge Founder: Bitcoin Could Fall to the Low $30,000s According to Bloomberg, SkyBridge Capital founder and managing partner A
+KAS: Ledger finds 7 more apps affected by private key vulnerability Ledger has expanded its security updates to seven more applications
+$AMZN (unlisted): JUST IN: 🇺🇸 Amazon $AMZN threatens to leave New York City if Mamdani-backed bill banning the outsourcing of deliveries passes. 🔴So
+
+Big moves (24h): PONS +17%
+Only in pump/signal channels (ignore): JST, $KAI (unlisted), FIGHT, $MDT (unlisted), $TZA (unlisted), $EVAA (unlisted)

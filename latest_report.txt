@@ -1,0 +1,78 @@
+Window: last 6h vs previous 72h   (history in DB: 504.0h)
+Left out of the rankings (always discussed): bitcoin, ethereum
+Sources: R=Reddit T=Telegram 4=4chan N=News X=X/Twitter Y=YouTube   voic = distinct people-hours talking about it
+
+== MOST TALKED ABOUT ==
+coin                               voic posts  vs base  sentiment  src   top channels                            
+ACU · Acurast                         1     6    4.0x  ++ +0.77  T     t.me/degenpump_crypto_pump_signals       [pump/signal only]
+AKE · Akedo                           1     3    6.0x  ++ +0.77  T     t.me/degenpump_crypto_pump_signals       [pump/signal only]
+LIT · Lighter                         1     3    6.0x  ++ +0.77  T     t.me/degenpump_crypto_pump_signals       [pump/signal only]
+$BTCDOM (unlisted)                    1     3    6.0x  ++ +0.77  T     t.me/degenpump_crypto_pump_signals       [pump/signal only]
+XMR · Monero                          1     1    0.3x  -- -0.54  4     /biz/                                    
+SPX · SPX6900                         1     1    3.0x  -  -0.23  4     /biz/                                    
+ENA · Ethena                          1     1    4.0x  ++ +0.36  T     t.me/binancekillers                      [pump/signal only]
+PRL · Pearl                           1     1    new   ++ +0.36  T     t.me/binancekillers                      [pump/signal only]
+PI · Pi Network                       1     1    new   ++ +0.36  T     t.me/binancekillers                      CG#3 EARLY? [pump/signal only]
+WLFI · World Liberty Financial        1     1    2.4x  ~  +0.00  4     /biz/                                    
+QNT · Quant                           1     1    0.9x  ~  +0.00  Y     yt:@hackyourcrypto                       
+
+== HEATING UP (buzz rising fastest vs its own baseline) ==
+  (nothing yet)
+
+== NEW ON THE RADAR (first mentions ever, in this window) ==
+  (nothing yet)
+
+== ONLY IN SIGNAL/PUMP CHANNELS (not ranked above) ==
+  ACU (6), AKE (3), LIT (3), $BTCDOM (unlisted) (3), ENA (1), PRL (1), PI (1)
+
+== EARLY SEARCH SIGNALS (climbing CoinGecko searches, price not run yet) ==
+PI · Pi Network              #3 (from #9)  price 24h +7%  chatter: 1 voices
+HYPE · Hyperliquid           #4 (from #15)  price 24h +4%  chatter: 0 voices
+PEPE                         #5 (new to list)  price 24h +5%  chatter: 0 voices
+LTC · Litecoin               #8 (new to list)  price 24h +8%  chatter: 0 voices
+FET · Artificial Superintell #9 (new to list)  price 24h +0%  chatter: 0 voices
+PENGU · Pudgy Penguins       #10 (new to list)  price 24h +1%  chatter: 0 voices
+
+== SEARCH INTEREST (CoinGecko trending now + Google & X Trends, 24h) ==
+PONS                         CoinGecko #2  on list   2.0h (was #4 2h ago)  0 voices (no chatter)  price 24h +17%, 1h -1.3%, since listed +0%  (searched after a pump)
+PI · Pi Network              CoinGecko #3  on list   8.0h (was #9 2h ago)  1 voices, 12.0x usual  price 24h +7%, 1h +0.6%, since listed -1%  <- EARLY? climbing, price not run yet
+HYPE · Hyperliquid           CoinGecko #4  on list   0.0h (was #15 2h ago)  0 voices (no chatter)  price 24h +4%, 1h -0.1%, since listed +0%  <- EARLY? climbing, price not run yet
+PEPE                         CoinGecko #5  on list   0.0h (new in 2h)  0 voices (no chatter)  price 24h +5%, 1h -0.4%, since listed +0%  <- EARLY? climbing, price not run yet
+BTW · Bitway                 CoinGecko #6  on list   6.8h (was #3 2h ago)  0 voices (no chatter)  price 24h +12%, 1h +3.7%, since listed +24%
+SOL · Solana                 CoinGecko #7  on list   9.0h (was #1 2h ago)  0 voices (no chatter)  price 24h +3%, 1h +0.1%, since listed +1%
+LTC · Litecoin               CoinGecko #8  on list   0.0h (new in 2h)  0 voices (no chatter)  price 24h +8%, 1h -0.1%, since listed +0%  <- EARLY? climbing, price not run yet
+FET · Artificial Superintell CoinGecko #9  on list   0.0h (new in 2h)  0 voices (no chatter)  price 24h +0%, 1h +1.0%, since listed +0%  <- EARLY? climbing, price not run yet
+PENGU · Pudgy Penguins       CoinGecko #10 on list   0.0h (new in 2h)  0 voices (no chatter)  price 24h +1%, 1h -0.3%, since listed +0%  <- EARLY? climbing, price not run yet
+AAVE                         CoinGecko #11 on list   1.0h (new in 2h)  0 voices (no chatter)  price 24h -0%, 1h -0.3%, since listed +1%
+XRP                          CoinGecko #12 on list   3.0h (was #10 2h ago)  0 voices (no chatter)  price 24h +3%, 1h +0.0%, since listed +1%
+STRK · Starknet              CoinGecko #14 on list   0.0h (was #11 2h ago)  0 voices (no chatter)  price 24h -9%, 1h +1.7%, since listed +0%
+ZEC · Zcash                  CoinGecko #15 on list   0.0h (was #13 2h ago)  0 voices (no chatter)  price 24h +6%, 1h -0.2%, since listed +0%
+B · BUILDon                                                0 voices (no chatter)  GOOGLE: "mel b" 200+
+
+== YOUTUBE (new videos from followed channels, 24h) ==
+@hackyourcrypto        0.7h ago         1 views (1/h, 0.0x channel's typical video), 0 comments  Quant Overledger: Connecting DLTs & Automating Finance
+@alexanderelorenzo     0.8h ago       123 views (160/h, 0.0x channel's typical video), 1 comments  What a 1913 Banking Investigation Reveals About Wall Street Today
+@c-zargetscrypto1677   0.8h ago        80 views (102/h, 0.2x channel's typical video), 24 comments  Bitcoin BTC Price Prediction: 12/12/2026
+@benjaminjcowen       10.3h ago     4,338 views (424/h, 0.1x channel's typical video), 2 comments  “It is what it is.”
+@benjaminjcowen       11.4h ago    23,192 views (2,041/h, 0.4x channel's typical video), 16 comments  What Does Technical Analysis Tell Us About Bitcoin? - ITC Conference 2026
+@hackyourcrypto       14.2h ago       216 views (15/h, 1.7x channel's typical video), 0 comments  XRP Price Update: From $3.84 to Just Over $1  <- TAKING OFF
+@alexanderelorenzo    16.8h ago     4,099 views (244/h, 1.4x channel's typical video), 20 comments  What Past Bitcoin Selloffs Can Teach You  <- TAKING OFF
+@digitalassetnews     17.1h ago     6,412 views (375/h, 0.8x channel's typical video), 28 comments  Bill Gates Says AI Can Crack Bitcoin. 100 BTC Says PROVE IT 📱
+@digitalassetnews     17.2h ago    11,895 views (693/h, 1.5x channel's typical video), 72 comments  Bill Gates Says AI Can Crack Bitcoin. 100 BTC Says PROVE IT  <- TAKING OFF
+@elliotrades_official 17.3h ago    10,512 views (608/h, 0.4x channel's typical video), 8 comments  The Fed Just Made This Crypto Crash MUCH Worse
+@coinbureau           17.9h ago     3,597 views (201/h, 0.1x channel's typical video), 10 comments  Can AI Break Bitcoin's Math?
+@cryptojebb           19.9h ago     4,190 views (211/h, 0.7x channel's typical video), 17 comments  The Secret To When Bitcoins Bull Market Returns...
+@tomcrown             20.0h ago     5,009 views (251/h, 0.9x channel's typical video), 4 comments  IS THE CRASH OVER?  LIVE TRADING NVDA BITCOIN CRYPTO
+@meetkevin            20.0h ago   182,290 views (9,107/h, 2.2x channel's typical video), 225 comments  liquidated.  <- TAKING OFF
+@cryptojebb           20.8h ago     3,465 views (167/h, 0.5x channel's typical video), 18 comments  When Will Bitcoin Bottom? Is Bitcoin Going Lower?
+@paulbarronnetwork    20.8h ago   181,713 views (8,741/h, 2.5x channel's typical video), 559 comments  Ledger Wallets Bitcoin Being Drained!🚨NOT A DRILL!  <- TAKING OFF
+@paulbarronnetwork    21.0h ago    41,852 views (1,995/h, 0.6x channel's typical video), 95 comments  Bear Market Not Over?📉Technical Analysis @EvanAldo
+@hackyourcrypto       21.1h ago       130 views (6/h, 0.9x channel's typical video), 0 comments  Crypto at $150: Why $600 Could Be Next
+@digitalassetnews     21.3h ago       497 views (23/h, 0.1x channel's typical video), 1 comments  Is Bitcoin really an inflation hedge? Not today.
+@tylerhillcryptoyt    21.5h ago     6,508 views (304/h, 0.5x channel's typical video), 50 comments  CRYPTO ALERT: MORE QUANTUM NEWS RELEASED!
+@meetkevin            22.5h ago    51,837 views (2,309/h, 0.5x channel's typical video), 10 comments  Stock Market: The Last Catalyst
+@cryptocapitalventure 22.9h ago    10,634 views (466/h, 0.5x channel's typical video), 46 comments  Crypto Enters Record Breaking CAPITULATION (But We've Been Here Before)
+@cryptosrus           23.3h ago    21,573 views (925/h, 0.7x channel's typical video), 41 comments  Bitcoin Faces a Make-or-Break Test
+@elliotrades_official 23.6h ago       565 views (358/h, 0.0x channel's typical video), 1 comments  Why I'm Still Buying Bitcoin
+@alexanderelorenzo    23.6h ago     2,907 views (123/h, 1.0x channel's typical video), 7 comments  What Wall Street Actually Put on the Blockchain
+
