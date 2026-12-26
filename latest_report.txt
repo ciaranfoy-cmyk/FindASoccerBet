@@ -1,0 +1,57 @@
+Window: last 6h vs previous 72h   (history in DB: 504.0h)
+Left out of the rankings (always discussed): bitcoin, ethereum
+Sources: R=Reddit T=Telegram 4=4chan N=News X=X/Twitter Y=YouTube   voic = distinct people-hours talking about it
+
+== MOST TALKED ABOUT ==
+coin                               voic posts  vs base  sentiment  src   top channels                            
+XRP                                   2     2    0.6x  +  +0.18  4N    decrypt.co, /biz/                        CG#8↑new
+VVV · Venice Token                    1     3    1.2x  ++ +0.67  T     t.me/degenpump_crypto_pump_signals       CG#1↑new EARLY? [pump/signal only]
+$BLUAI (unlisted)                     1     3    new   ++ +0.77  T     t.me/degenpump_crypto_pump_signals       [pump/signal only]
+TAO · Bittensor                       1     1    6.0x  ++ +0.36  T     t.me/bitcoinbullets                      CG#5↑new
+LTC · Litecoin                        1     1    1.3x  ++ +0.36  T     t.me/binancekillers                      [pump/signal only]
+XLM · Stellar                         1     1    6.0x  ~  +0.00  Y     yt:@tylerhillcryptoyt                    [pump/signal only]
+CAP                                   1     1    6.0x  ++ +0.51  T     t.me/CoinBureau                          
+SOL · Solana                          1     1    0.4x  +  +0.25  T     t.me/cointelegraph                       
+XMR · Monero                          1     1    0.6x  +  +0.32  4     /biz/                                    
+LINK · Chainlink                      1     1    0.4x  ~  +0.00  4     /biz/                                    
+WIF · dogwifhat                       1     1    new   +  +0.20  4     /biz/                                    
+
+== HEATING UP (buzz rising fastest vs its own baseline) ==
+  (nothing yet)
+
+== NEW ON THE RADAR (first mentions ever, in this window) ==
+  (nothing yet)
+
+== ONLY IN SIGNAL/PUMP CHANNELS (not ranked above) ==
+  VVV (3), $BLUAI (unlisted) (3), LTC (1), XLM (1)
+
+== EARLY SEARCH SIGNALS (climbing CoinGecko searches, price not run yet) ==
+VVV · Venice Token           #1 (from #9)  price 24h +2%  chatter: 1 voices
+LIT · Lighter                #4 (new to list)  price 24h -2%  chatter: 0 voices
+PUMP · Pump.fun              #7 (from #5)  price 24h -1%  chatter: 0 voices
+KAS · Kaspa                  #9 (new to list)  price 24h -0%  chatter: 0 voices
+
+== SEARCH INTEREST (CoinGecko trending now + Google & X Trends, 24h) ==
+VVV · Venice Token           CoinGecko #1  on list   2.6h (was #9 2h ago)  1 voices, 1.2x usual  price 24h +2%, 1h -1.0%, since listed -0%  <- EARLY? climbing, price not run yet
+TRUMP · Official Trump       CoinGecko #2  on list  10.6h  0 voices (no chatter)  price 24h -3%, 1h -0.7%, since listed -1%
+LIT · Lighter                CoinGecko #4  on list   0.0h (new in 2h)  0 voices (no chatter)  price 24h -2%, 1h +1.5%, since listed +0%  <- EARLY? climbing, price not run yet
+TAO · Bittensor              CoinGecko #5  on list   3.9h (was #3 2h ago)  1 voices, 6.0x usual  price 24h +7%, 1h -1.4%, since listed +0%
+TAUFA · TAU FA               CoinGecko #6  on list   7.6h (was #1 2h ago)  0 voices (no chatter)
+PUMP · Pump.fun              CoinGecko #7  on list   0.0h (was #5 2h ago)  0 voices (no chatter)  price 24h -1%, 1h +1.0%, since listed +0%  <- EARLY? climbing, price not run yet
+XRP                          CoinGecko #8  on list   0.6h (was #4 2h ago)  2 voices, 0.6x usual  price 24h -2%, 1h -0.4%, since listed -0%
+KAS · Kaspa                  CoinGecko #9  on list   0.0h (new in 2h)  0 voices (no chatter)  price 24h -0%, 1h -0.3%, since listed +0%  <- EARLY? climbing, price not run yet
+ZEC · Zcash                  CoinGecko #10 on list   3.9h (was #7 2h ago)  0 voices (no chatter)  price 24h -3%, 1h -0.9%, since listed -1%
+STRK · Starknet              CoinGecko #11 on list   3.6h (was #13 2h ago)  0 voices (no chatter)  price 24h -3%, 1h -0.3%, since listed +0%
+NEAR · NEAR Protocol         CoinGecko #12 on list   0.0h (new in 2h)  0 voices (no chatter)  price 24h -1%, 1h -0.2%, since listed +0%
+PRL · Pearl                  CoinGecko #13 on list   0.6h (new in 2h)  0 voices (no chatter)  price 24h -2%, 1h +0.2%, since listed -1%
+ONDO                         CoinGecko #14 on list   1.6h (new in 2h)  0 voices (no chatter)  price 24h -4%, 1h -0.3%, since listed -0%
+
+== YOUTUBE (new videos from followed channels, 24h) ==
+@digitalassetnews      0.5h ago        65 views (129/h, 0.0x channel's typical video), 1 comments  House committee advances bill to close crypto wash sale loophole
+@coinbureau            1.6h ago       284 views (185/h, 0.0x channel's typical video), 1 comments  Why does France want to put the stock market on blockchain?
+@hackyourcrypto        1.6h ago        56 views (35/h, 0.3x channel's typical video), 0 comments  Crypto Fear Hits Multi-Year Low—I'm Buying the Dip
+@digitalassetnews      4.1h ago     4,219 views (1,028/h, 0.6x channel's typical video), 20 comments  The Crypto Tax Rule That EXPIRES December 31
+@coinbureau            4.4h ago    12,664 views (2,892/h, 0.2x channel's typical video), 20 comments  BitMine Just Stopped Buying ETH. What Now?
+@tylerhillcryptoyt     6.6h ago     3,495 views (529/h, 0.4x channel's typical video), 6 comments  XRP ALERT: 30% MOVE INBOUND
+@digitalassetnews     10.6h ago     6,693 views (635/h, 0.9x channel's typical video), 12 comments  Coinbase confirms a Christmas Day hack of up to $86 million
+

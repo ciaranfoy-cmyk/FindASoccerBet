@@ -1,0 +1,36 @@
+Market: BTC $49,024 -1.7% · ETH $1,568 -1.5% · mood nervous (+0.03) · your accounts: 4 bullish / 1 bearish posts (12h)
+
+🗣 MOST TALKED ABOUT (last 24h, BTC/ETH aside)
+XMR · Monero: 13 people, 3.5x usual (4chan; mixed) · $389, -7% 24h, +2% 7d
+XRP: 9 people, 0.7x usual (4chan, news, YouTube; mixed) · $0.8, -2% 24h, +1% 7d
+LINK · Chainlink: 7 people, 0.9x usual (4chan; mixed) · $7.76, -2% 24h, -2% 7d
+SOL · Solana: 5 people, 0.5x usual (4chan, Telegram, YouTube; positive) · $59.72, -3% 24h, -1% 7d
+LTC · Litecoin: 3 people, 1.0x usual (4chan, Telegram; mixed) · $41.84, -1% 24h, -5% 7d
+IMX · Immutable: 1 people, new (4chan; negative)
+ARB · Arbitrum: 1 people, 0.7x usual (Telegram; negative) · $0.105, -2% 24h, -5% 7d
+PEPE: 1 people, 0.5x usual (4chan; mixed)
+
+📈 GAINING ATTENTION THIS WEEK (share of all coin talk, vs the week before)
+XRP: 8.6% → 12.3% · $0.8, -2% 24h, +1% 7d
+LINK · Chainlink: 7.0% → 9.2% · $7.76, -2% 24h, -2% 7d
+HBAR · Hedera: 0.6% → 2.7% · $0.04651, -1% 24h, -4% 7d
+ZEC · Zcash: 1.2% → 3.2% · $798, -3% 24h, +17% 7d
+DOGE · Dogecoin: 1.1% → 2.1%
+WLFI · World Liberty Financial: 0.8% → 1.8%
+📉 Fading: SOL 10.0% → 8.0%, ICP 2.6% → 0.9%, BNB 2.0% → 0.7%, LTC 2.2% → 1.1%
+
+🎙 YOUR ACCOUNTS & YOUTUBERS
+XRP: @tylerhillcryptoyt
+▶ @digitalassetnews: "Coinbase confirms a Christmas Day hack of up to $86 million" (6,693 views, 0.9x their usual)
+▶ @digitalassetnews: "The Crypto Tax Rule That EXPIRES December 31" (4,219 views, 0.6x their usual)
+▶ @tylerhillcryptoyt: "XRP ALERT: 30% MOVE INBOUND" (3,495 views, 0.4x their usual)
+
+🔎 MOST SEARCHED (CoinGecko): VVV +2%, TRUMP -3%, LIT -2%, TAO +7%, TAUFA, PUMP -1%, XRP -2%, KAS -0%
+
+📰 IN THE NEWS
+SOL: 🔥 JUST IN: Circle just minted 250M $USDC on Solana. Is someone getting a late Christmas present? News | Markets | YouTube
+CAP: 📺 THE BUREAU ROLLUP - 26th December, Saturday. Here's everything you might have missed on our YouTube today! ➖➖➖➖ 📺 What Just Happ
+XRP: The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1 Ripple won a federal bank charter, a Moody's rating and Robinho
+ARB: On-Chain Investigator Says Bybit Helped Freeze About 604,000 USDC Linked to Coinbase Exploit On-chain investigator Darcy said addr
+
+Only in pump/signal channels (ignore): VVV, $DODOX (unlisted), INIT, TAG, STRK, LIGHT
